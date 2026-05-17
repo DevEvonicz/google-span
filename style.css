@@ -1,0 +1,13 @@
+.google{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    font-size: 540px;
+    font-weight: bold;
+
+
+
+}
